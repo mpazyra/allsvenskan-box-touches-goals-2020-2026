@@ -11,13 +11,10 @@ Static PNG images in this repository are reference snapshots from an interactive
 
 ## Slides Preview
 ![Slide 1](slide_01_project_overview.png.png)
-![Slide 2](slide_02_box_touches%26goal_production.png)
+![Slide 2](slide_02_box_touches&26goal_production.png)
 ![Slide 3](slide_03_finishing_efficiency_analysis.png)
 ![Slide 4](slide_04_goal_output_vs_expectation.png)
 ![Slide 5](slide_05_offensive_team_profiles.png)
 
-## Planned / Additional Files
-- `sql/` — SQL Server queries and views
-- `python/` — ETL, regression, and residual scripts
-- `powerbi/` — `.pbix` report file
-- `assets/` — verified PDF export
+## Pipeline & Notes
+- Data script: `python/build_allsvenskan_dataset.py` (drafted with AI assistance; manually verified for data hygiene and statistical logic).
