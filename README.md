@@ -14,7 +14,7 @@ This project evaluates whether higher opposition penalty-box touch volume transl
 
 ## Slides Preview
 ![Slide 1](slide_01_project_overview.png.png)
-![Slide 2](slide_02_box_touches&26goal_production.png)
+![Slide 2](slide_02_box_touches%26goal_production.png)
 ![Slide 3](slide_03_finishing_efficiency_analysis.png)
 ![Slide 4](slide_04_goal_output_vs_expectation.png)
 ![Slide 5](slide_05_offensive_team_profiles.png)
