@@ -1,5 +1,5 @@
 # Allsvenskan: Box Touches to Goals (2020–2026)
-
+**Personal & portfolio use only.** Independent sports analytics project; no raw source datasets are redistributed in this repository, and the project is not affiliated with, endorsed by, or licensed from third-party data providers.
 League-wide attacking analysis examining how penalty-box touches relate to goals across Allsvenskan (2020–2026).
 
 ## Interactive Report Note
